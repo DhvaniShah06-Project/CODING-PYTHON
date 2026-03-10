@@ -1,0 +1,22 @@
+Hello World!!.
+This is practicing file handling in python.
+Line3.
+Line4.
+Line5.
+Line6.
+85
+96
+25
+10
+45
+Hello World!!.
+This is practicing file handling in python.
+Line3.
+Line4.
+Line5.
+Line6.
+85
+96
+25
+10
+45

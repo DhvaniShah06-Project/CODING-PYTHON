@@ -1,0 +1,19 @@
+Line Count : 1
+Word Count : 2
+Total Count : 11
+
+Occurence :  3
+
+101 ABC 81.66666666666667102 XYZ 55.0103 PQR 72.0104 RST 74.4
+
+Maximum : 96
+Minimum : 10
+
+Line4. Hello Line3. handling Line5. Line3 in python. practicing is World!!. file This 
+
+hello 1world!!. 1this 1is 1practicing 1file 1handling 1in 1python. 1line3. 1line4. 1line5. 1
+
+101 ABC A 
+102 XYZ C 
+103 PQR B 
+104 RST B 
